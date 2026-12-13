@@ -79,7 +79,7 @@ if (Test-Path (Join-Path $dest ".git")) {
 }
 
 if (-not (Test-Path (Join-Path $dest "install"))) {
-  throw "Checkout completed but '$dest\install' is missing — is '$Repo' the Omarchy repo?"
+  throw "Checkout completed but '$dest\install' is missing is '$Repo' the Omarchy repo?"
 }
 
 $commit = (& git -C $dest rev-parse --short HEAD).Trim()

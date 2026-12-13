@@ -51,7 +51,13 @@ if (-not $ContainerName) {
 }
 
 # Clean up any leftover container with this name from a previous run.
-& wslc.exe rm $ContainerName 2>$null | Out-Null
+try {
+    & wslc.exe rm $ContainerName 2>&1 | Out-Null
+}
+catch {
+    # Ignore cleanup errors if the container is already gone.
+}
+$global:LASTEXITCODE = 0
 
 Write-Host "Exporting image '$Image' -> '$OutFile'" -ForegroundColor Cyan
 try {
@@ -64,7 +70,13 @@ try {
   if ($LASTEXITCODE -ne 0) { throw "wslc export failed (exit $LASTEXITCODE)" }
 }
 finally {
-  & wslc.exe rm $ContainerName 2>$null | Out-Null
+try {
+    & wslc.exe rm $ContainerName 2>&1 | Out-Null
+}
+catch {
+    # Ignore cleanup errors if the container is already gone.
+}
+  $global:LASTEXITCODE = 0
 }
 
 $size = [math]::Round((Get-Item $OutFile).Length / 1GB, 2)

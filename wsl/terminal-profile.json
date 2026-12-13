@@ -1,39 +1,37 @@
 {
-  "profiles": [
-    {
-      "name": "Omarchy",
-      "colorScheme": "Omarchy Tokyo Night",
-      "font": {
-        "face": "CaskaydiaMono Nerd Font",
-        "size": 11
-      },
-      "startingDirectory": "~",
-      "cursorShape": "bar"
+    "schemes": [
+        {
+            "name": "Forest Night",
+            "background": "#1a2125",
+            "foreground": "#c9d1d9",
+            "cursorColor": "#ffffff",
+            "selectionBackground": "#3a4a55",
+            "black": "#1a2125",
+            "red": "#E91E63",
+            "green": "#8FBC8F",
+            "yellow": "#F39C12",
+            "blue": "#4ECDC4",
+            "purple": "#9B59B6",
+            "cyan": "#4ECDC4",
+            "white": "#c9d1d9",
+            "brightBlack": "#4a5568",
+            "brightRed": "#c78a7a",
+            "brightGreen": "#8FBC8F",
+            "brightYellow": "#FFB74D",
+            "brightBlue": "#66D9EF",
+            "brightPurple": "#9B59B6",
+            "brightCyan": "#66D9EF",
+            "brightWhite": "#ffffff"
+        }
+    ],
+    "profiles": {
+        "list": [
+            {
+                "guid": "{08494fb4-4b95-4aad-9247-953bd5eaba04}",
+                "name": "Omarchy (Forest Night)",
+                "commandline": "wsl.exe -d Omarchy",
+                "colorScheme": "Forest Night"
+            }
+        ]
     }
-  ],
-  "schemes": [
-    {
-      "name": "Omarchy Tokyo Night",
-      "background": "#1A1B26",
-      "foreground": "#A9B1D6",
-      "cursorColor": "#C0CAF5",
-      "selectionBackground": "#7AA2F7",
-      "black": "#32344A",
-      "red": "#F7768E",
-      "green": "#9ECE6A",
-      "yellow": "#E0AF68",
-      "blue": "#7AA2F7",
-      "purple": "#AD8EE6",
-      "cyan": "#449DAB",
-      "white": "#787C99",
-      "brightBlack": "#444B6A",
-      "brightRed": "#FF7A93",
-      "brightGreen": "#B9F27C",
-      "brightYellow": "#FF9E64",
-      "brightBlue": "#7DA6FF",
-      "brightPurple": "#BB9AF7",
-      "brightCyan": "#0DB9D7",
-      "brightWhite": "#ACB0D0"
-    }
-  ]
 }
